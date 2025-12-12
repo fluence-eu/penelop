@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<penelop version_penelop="1" build_penelop="1" date_creation="2025-12-05T00:00:00.000" expediteur="#EMPTY">
+  <donnee_reguliere>
+    <destinataire ref_ID_intermediaire="00000">
+      <personnes>
+      </personnes>
+      <contrats>
+      </contrats>
+    </destinataire>
+  </donnee_reguliere>
+</penelop>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Invalid Penelop file - multiple validation errors -->
+<penelop version_penelop="1" date_creation="2025-12-05T10:30:00.000">
+  <!-- Missing required attribute: build_penelop -->
+  <!-- Missing required attribute: expediteur -->
+
+  <donnee_reguliere>
+    <destinataire>
+      <!-- Missing required attribute: ref_ID_intermediaire -->
+      <personnes>
+        <personne ID_personne="P001">
+          <!-- Missing required attribute: nom_patronymique -->
+        </personne>
+        <!-- Duplicate ID - should fail validation -->
+        <personne ID_personne="P001" nom_patronymique="AUTRE" />
+      </personnes>
+      <contrats>
+        <contrat ID_contrat="C001" num_contrat="TEST-001" ref_ID_produit="INVALID_PROD">
+          <!-- ref_ID_produit references non-existent product -->
+          <roles>
+            <role ID_role="R001" ref_ID_personne="INVALID_PERSON" code_role="X" />
+            <!-- ref_ID_personne references non-existent person -->
+            <!-- code_role "X" is invalid -->
+          </roles>
+          <support_composants>
+            <support_composant ID_support_composant="SC001" valeur_cotation_euro="invalid_number" nombre_de_parts="-100" montant_en_euro="abc" />
+            <!-- valeur_cotation_euro should be numeric -->
+            <!-- nombre_de_parts negative may be invalid in context -->
+            <!-- montant_en_euro should be numeric -->
+          </support_composants>
+        </contrat>
+      </contrats>
+    </destinataire>
+  </donnee_reguliere>
+
+  <!-- Invalid tag - not part of Penelop schema -->
+  <invalid_section>
+    <unknown_element>This should not be here</unknown_element>
+  </invalid_section>
+
+  <!-- donnee_specifique is missing required data -->
+  <donnee_specifique>
+    <!-- No products defined, but contracts reference them -->
+  </donnee_specifique>
+</penelop>

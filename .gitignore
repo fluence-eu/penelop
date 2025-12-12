@@ -1,0 +1,41 @@
+/.bundle/
+/.yardoc
+/_yardoc/
+/coverage/
+/doc/
+/pkg/
+/spec/reports/
+/tmp/
+
+# Gem artifacts
+*.gem
+vendor/bundle/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env*
+!.env.example
+
+# Logs
+*.log
+
+# RSpec
+.rspec_status
+
+# Bundler
+Gemfile.lock
+
+# Claude Code / Specify
+.claude/
+.specify/
+CLAUDE.md
+specs/

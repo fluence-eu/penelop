@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<penelop version_penelop="1" build_penelop="22" date_creation="2025-12-05T10:30:00.000" expediteur="#TEST">
+  <donnee_reguliere>
+    <destinataire ref_ID_intermediaire="12345" date_debut_historique_fichier="2025-12-01" date_fin_historique_fichier="2025-12-05">
+      <personnes>
+        <personne ID_personne="P001" ref_personne="P001" nom_patronymique="DUPONT" prenoms="Jean" nom_d_usage="DUPONT" date_naissance="1980-05-15" sexe="M" code_civilite="MON" adr_ligne1="123 Rue de la Paix" code_postal="75001" ville="Paris" pays="France" code_pays="FR" email_adresse_principale="jean.dupont@email.com" />
+        <personne ID_personne="P002" ref_personne="P002" nom_patronymique="MARTIN" prenoms="Marie" nom_d_usage="MARTIN" date_naissance="1985-08-22" sexe="F" code_civilite="MME" adr_ligne1="456 Avenue des Champs" code_postal="69001" ville="Lyon" pays="France" code_pays="FR" />
+        <personne ID_personne="P003" ref_personne="P003" nom_patronymique="ACME CORP" flag_pers_morale="OUI" sexe="I" code_civilite="STE" siren="123456789" adr_ligne1="789 Boulevard Industriel" code_postal="92000" ville="Nanterre" pays="France" code_pays="FR" />
+      </personnes>
+      <contrats>
+        <contrat ID_contrat="C001" num_contrat="AV-2025-001" ancien_num_contrat="AV-2025-001" num_souscription="S001" ref_ID_produit="PROD01" ref_ID_conseiller="12345" date_effet_contrat="2020-01-15" code_regime_fiscal="ASV" devise_de_reference="EUR" VP_periodicite="ANN" date_situation="2025-12-05" valeur_acquise="150000.00" code_etat_contrat="ENC">
+          <roles>
+            <role ID_role="R001" ref_ID_personne="P001" code_role="S" />
+            <role ID_role="R002" ref_ID_personne="P002" code_role="B" />
+          </roles>
+          <support_composants>
+            <support_composant ID_support_composant="SC001" ref_ID_support_info_generale="SUP001" valeur_cotation_euro="125.50" nombre_de_parts="800.00" date_cotation="2025-12-04" date_valorisation="2025-12-05" montant_en_euro="100400.00" code_devise_cotation="EUR" indicateur_de_PMV="15.25" code_ref_calcul_indicateur="PRP" />
+            <support_composant ID_support_composant="SC002" ref_ID_support_info_generale="SUP002" valeur_cotation_euro="1.00" nombre_de_parts="49600.00" flag_quantite_exprimee_en_montant="NON" date_cotation="2025-12-05" date_valorisation="2025-12-05" montant_en_euro="49600.00" code_devise_cotation="EUR" />
+          </support_composants>
+          <evt_globaux>
+            <evt_global ID_evt_global="EVT001" code_type_evt_global="ENT" date_reception_demande="2020-01-15" date_derniere_modification="2020-01-15T10:00:00" date_effet_evt="2020-01-15" montant_total_brut="100000.00" montant_total_net="100000.00" montant_total_frais="0.00" montant_frais_lies_evt_detail="0.00" code_statut_evt="VAL" date_debut_ref_periode="2020-01-15" date_fin_ref_periode="2020-01-15" ordre="1" ref_expediteur_evt_global="INIT001">
+              <evt_details>
+                <evt_detail ID_evt_detail="EVT001D1" ref_ID_interne_support_info_generale="SUP001" valeur_cotation_euro="100.00" nombre_de_parts="500.00" date_cotation="2020-01-15" montant_en_euro="50000.00" montant_frais_evt_detail_euro="0.00" code_devise_cotation="EUR" taux_conversion_devise="1.00" date_conversion="2020-01-15T10:00:00" montant_dans_la_devise="50000.00" date_d_execution="2020-01-15T10:00:00" info_complementaire="Versement initial" />
+                <evt_detail ID_evt_detail="EVT001D2" ref_ID_interne_support_info_generale="SUP002" valeur_cotation_euro="1.00" nombre_de_parts="50000.00" date_cotation="2020-01-15" montant_en_euro="50000.00" montant_frais_evt_detail_euro="0.00" code_devise_cotation="EUR" taux_conversion_devise="1.00" date_conversion="2020-01-15T10:00:00" montant_dans_la_devise="50000.00" date_d_execution="2020-01-15T10:00:00" info_complementaire="Versement initial fonds euros" />
+              </evt_details>
+            </evt_global>
+            <evt_global ID_evt_global="EVT002" code_type_evt_global="DDR" date_reception_demande="2025-06-15" date_derniere_modification="2025-06-15T14:30:00" date_effet_evt="2025-06-15" montant_total_brut="1500.00" montant_total_net="1500.00" montant_total_frais="0.00" montant_frais_lies_evt_detail="0.00" code_statut_evt="VAL" date_debut_ref_periode="2025-06-15" date_fin_ref_periode="2025-06-15" ordre="2" ref_expediteur_evt_global="DIV001">
+              <evt_details>
+                <evt_detail ID_evt_detail="EVT002D1" ref_ID_interne_support_info_generale="SUP001" valeur_cotation_euro="2.50" nombre_de_parts="600.00" date_cotation="2025-06-15" montant_en_euro="1500.00" montant_frais_evt_detail_euro="0.00" code_devise_cotation="EUR" taux_conversion_devise="1.00" date_conversion="2025-06-15T14:30:00" montant_dans_la_devise="1500.00" date_d_execution="2025-06-15T14:30:00" info_complementaire="tcc_movement_nature_label='DIVIDENDES';tcc_movement_nature_code=670" />
+              </evt_details>
+            </evt_global>
+          </evt_globaux>
+        </contrat>
+        <contrat ID_contrat="C002" num_contrat="CAP-2025-002" ancien_num_contrat="CAP-2025-002" num_souscription="S002" ref_ID_produit="PROD02" ref_ID_conseiller="12345" date_effet_contrat="2022-03-01" code_regime_fiscal="CAP" devise_de_reference="EUR" VP_periodicite="ANN" date_situation="2025-12-05" valeur_acquise="75000.00" code_etat_contrat="ENC">
+          <roles>
+            <role ID_role="R003" ref_ID_personne="P003" code_role="S" />
+          </roles>
+          <support_composants>
+            <support_composant ID_support_composant="SC003" ref_ID_support_info_generale="SUP003" valeur_cotation_euro="50.25" nombre_de_parts="1492.54" date_cotation="2025-12-04" date_valorisation="2025-12-05" montant_en_euro="75000.00" code_devise_cotation="EUR" />
+          </support_composants>
+        </contrat>
+      </contrats>
+    </destinataire>
+  </donnee_reguliere>
+  <donnee_specifique>
+    <produit ID_produit="PROD01" ref_ID_fournisseur="FOURN01" designation="Assurance Vie Multisupport" code_type_produit="AVE" flag_multisupport="OUI" code_regime_fiscal="ASV" code_interne_produit="AVM001" />
+    <produit ID_produit="PROD02" ref_ID_fournisseur="FOURN01" designation="Contrat de Capitalisation" code_type_produit="CAP" flag_multisupport="OUI" code_regime_fiscal="CAP" code_interne_produit="CAP001" />
+    <fournisseur_consomme ID_fournisseur="FOURN01" Libelle_court="AssurVie SA" />
+    <intermediaire_consomme ID_intermediaire="12345" code_interne1="12345" denomination="Cabinet Conseil Finance" />
+    <support_info_gen_consomme ID_support_info_generale="SUP001" ref_ID_fournisseur="FOURN01" origine_du_code_courant="ISIN" code_courant="FR0010135103" origine_du_code_precedent="ISIN" code_precedent="FR0010135103" designation="Carmignac Patrimoine A EUR Acc" societe_de_gestion="Carmignac Gestion" code_devise_cotation="EUR" flag_mode_de_cotation="NON" ref_ID_categorisation_support="UCP" />
+    <support_info_gen_consomme ID_support_info_generale="SUP002" ref_ID_fournisseur="FOURN01" origine_du_code_courant="FONG" code_courant="FEUR001" origine_du_code_precedent="FONG" code_precedent="FEUR001" designation="Fonds Euros Securite" societe_de_gestion="AssurVie SA" code_devise_cotation="EUR" flag_mode_de_cotation="NON" ref_ID_categorisation_support="ENG" />
+    <support_info_gen_consomme ID_support_info_generale="SUP003" ref_ID_fournisseur="FOURN01" origine_du_code_courant="ISIN" code_courant="LU0599946893" origine_du_code_precedent="ISIN" code_precedent="LU0599946893" designation="Pictet Global Megatrend Selection" societe_de_gestion="Pictet Asset Management" code_devise_cotation="EUR" flag_mode_de_cotation="NON" ref_ID_categorisation_support="UCP" />
+  </donnee_specifique>
+</penelop>

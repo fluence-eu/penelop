@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<penelop version_penelop="1" build_penelop="1" build_donnees_references="1" date_creation="2025-12-10T08:00:00.000" flag_option_hierarchie_recursive="OUI" expediteur="#FLUENCE">
+  <donnee_reguliere>
+    <destinataire ref_ID_intermediaire="99999" date_debut_historique_fichier="2025-12-01" date_fin_historique_fichier="2025-12-10">
+      <personnes>
+        <personne ID_personne="PERS001" ref_personne="PERS001" nom_patronymique="BERNARD" prenoms="Sophie" nom_d_usage="BERNARD-LEROY" date_naissance="1975-11-30" sexe="F" code_civilite="MME" flag_pers_morale="NON" adr_ligne1="10 Place Bellecour" adr_ligne2="Appartement 5B" code_postal="69002" ville="Lyon" pays="France" code_pays="FR" email_adresse_principale="sophie.bernard@example.com" info_complementaire="69;003;LYON;1;I;;;;99100;2020-01-01;2025-12-01;2025-12-01;2025-12-01;" />
+      </personnes>
+      <contrats>
+        <contrat ID_contrat="CTR001" num_contrat="PEA-2023-12345" ancien_num_contrat="PEA-2023-12345" num_souscription="SUB001" ref_ID_produit="PRODPEA" ref_ID_conseiller="99999" date_effet_contrat="2023-06-15" code_regime_fiscal="AUT" devise_de_reference="EUR" VP_periodicite="ANN" date_situation="2025-12-10" valeur_acquise="250000.00" valeur_acquise_date="2025-12-10" valeur_rachat="245000.00" somme_versements="200000.00" somme_rachats="0.00" code_etat_contrat="ENC" date_terme="2053-06-14" flag_demembrement="NON" flag_nantissement="NON">
+          <roles>
+            <role ID_role="ROLE001" ref_ID_personne="PERS001" code_role="S A" />
+          </roles>
+          <support_composants>
+            <support_composant ID_support_composant="SUPC001" ref_ID_support_info_generale="INFO001" ISIN_support_info_generale="FR0000120271" valeur_cotation_euro="58.45" nombre_de_parts="500.00" date_cotation="2025-12-09" date_valorisation="2025-12-10" montant_en_euro="29225.00" code_devise_cotation="EUR" indicateur_de_PMV="12.50" code_ref_calcul_indicateur="PRP" flag_quantite_exprimee_en_montant="NON" />
+            <support_composant ID_support_composant="SUPC002" ref_ID_support_info_generale="INFO002" ISIN_support_info_generale="FR0000131104" valeur_cotation_euro="65.80" nombre_de_parts="300.00" date_cotation="2025-12-09" date_valorisation="2025-12-10" montant_en_euro="19740.00" code_devise_cotation="EUR" indicateur_de_PMV="8.75" code_ref_calcul_indicateur="PRP" flag_quantite_exprimee_en_montant="NON" />
+            <support_composant ID_support_composant="SUPC003" ref_ID_support_info_generale="INFO003" valeur_cotation_euro="1.00" nombre_de_parts="201035.00" date_cotation="2025-12-10" date_valorisation="2025-12-10" montant_en_euro="201035.00" code_devise_cotation="EUR" flag_quantite_exprimee_en_montant="NON" />
+          </support_composants>
+          <evt_globaux>
+            <evt_global ID_evt_global="EVTG001" code_type_evt_global="ENT" date_reception_demande="2023-06-15" date_derniere_modification="2023-06-15T09:00:00" date_effet_evt="2023-06-15" montant_total_brut="200000.00" montant_total_net="200000.00" montant_total_frais="0.00" montant_frais_lies_evt_detail="0.00" code_statut_evt="VAL" date_debut_ref_periode="2023-06-15" date_fin_ref_periode="2023-06-15" ordre="1" ref_expediteur_evt_global="TRANSFER001">
+              <evt_details>
+                <evt_detail ID_evt_detail="EVTD001" ref_ID_interne_support_info_generale="INFO003" valeur_cotation_euro="1.00" nombre_de_parts="200000.00" date_cotation="2023-06-15" montant_en_euro="200000.00" montant_frais_evt_detail_euro="0.00" code_devise_cotation="EUR" taux_conversion_devise="1.00" date_conversion="2023-06-15T09:00:00" montant_dans_la_devise="200000.00" date_d_execution="2023-06-15T09:00:00" info_complementaire="tcc_movement_nature_label='TRANSFERT FONDS PEA';tcc_movement_nature_code=704" />
+              </evt_details>
+            </evt_global>
+            <evt_global ID_evt_global="EVTG002ARV" code_type_evt_global="ARV" date_reception_demande="2024-03-10" date_derniere_modification="2024-03-10T14:00:00" date_effet_evt="2024-03-10" montant_total_brut="50000.00" montant_total_net="50000.00" montant_total_frais="250.00" montant_frais_lies_evt_detail="250.00" code_statut_evt="VAL" date_debut_ref_periode="2024-03-10" date_fin_ref_periode="2024-03-10" ordre="1">
+              <evt_details>
+                <evt_detail ID_evt_detail="EVTD002A" ref_ID_interne_support_info_generale="INFO001" valeur_cotation_euro="52.00" nombre_de_parts="500.00" date_cotation="2024-03-10" montant_en_euro="26000.00" montant_frais_evt_detail_euro="130.00" code_devise_cotation="EUR" taux_conversion_devise="1.00" date_conversion="2024-03-10T14:00:00" montant_dans_la_devise="26000.00" date_d_execution="2024-03-10T14:00:00" info_complementaire="tcc_movement_nature_label='ACHAT AU COMPTANT';tcc_movement_nature_code=0601;ref_expediteur_evt_global=ARB001;code_penelop=B_ACHAT" />
+                <evt_detail ID_evt_detail="EVTD002B" ref_ID_interne_support_info_generale="INFO002" valeur_cotation_euro="60.00" nombre_de_parts="300.00" date_cotation="2024-03-10" montant_en_euro="18000.00" montant_frais_evt_detail_euro="90.00" code_devise_cotation="EUR" taux_conversion_devise="1.00" date_conversion="2024-03-10T14:00:00" montant_dans_la_devise="18000.00" date_d_execution="2024-03-10T14:00:00" info_complementaire="tcc_movement_nature_label='ACHAT AU COMPTANT';tcc_movement_nature_code=0601;ref_expediteur_evt_global=ARB001;code_penelop=B_ACHAT" />
+                <evt_detail ID_evt_detail="EVTD002C" ref_ID_interne_support_info_generale="INFO003" valeur_cotation_euro="1.00" nombre_de_parts="-44000.00" date_cotation="2024-03-10" montant_en_euro="-44000.00" montant_frais_evt_detail_euro="30.00" code_devise_cotation="EUR" taux_conversion_devise="1.00" date_conversion="2024-03-10T14:00:00" montant_dans_la_devise="-44000.00" date_d_execution="2024-03-10T14:00:00" info_complementaire="generated" />
+              </evt_details>
+            </evt_global>
+            <evt_global ID_evt_global="EVTG003" code_type_evt_global="B_IN_ESPECE" date_reception_demande="2025-09-15" date_derniere_modification="2025-09-15T10:00:00" date_effet_evt="2025-09-15" montant_total_brut="1035.00" montant_total_net="1035.00" montant_total_frais="0.00" montant_frais_lies_evt_detail="0.00" code_statut_evt="VAL" date_debut_ref_periode="2025-09-15" date_fin_ref_periode="2025-09-15" ordre="2" ref_expediteur_evt_global="DIV2025001">
+              <evt_details>
+                <evt_detail ID_evt_detail="EVTD003" ref_ID_interne_support_info_generale="INFO001" valeur_cotation_euro="2.07" nombre_de_parts="500.00" date_cotation="2025-09-15" montant_en_euro="1035.00" montant_frais_evt_detail_euro="0.00" code_devise_cotation="EUR" taux_conversion_devise="1.00" date_conversion="2025-09-15T10:00:00" montant_dans_la_devise="1035.00" date_d_execution="2025-09-15T10:00:00" info_complementaire="tcc_movement_nature_label='PAIEMENT DIVIDENDE VALEUR FR.';tcc_movement_nature_code=3601" />
+              </evt_details>
+            </evt_global>
+          </evt_globaux>
+        </contrat>
+      </contrats>
+    </destinataire>
+  </donnee_reguliere>
+  <donnee_specifique>
+    <produit ID_produit="PRODPEA" ref_ID_fournisseur="FOURNPEA" designation="Plan Epargne Actions" code_type_produit="CTI" flag_multisupport="OUI" code_regime_fiscal="AUT" code_interne_produit="PEA001" />
+    <fournisseur_consomme ID_fournisseur="FOURNPEA" Libelle_court="Courtier PEA" />
+    <intermediaire_consomme ID_intermediaire="99999" code_interne1="99999" denomination="Fluence Patrimoine" />
+    <support_info_gen_consomme ID_support_info_generale="INFO001" ref_ID_fournisseur="FOURNPEA" origine_du_code_courant="ISIN" code_courant="FR0000120271" origine_du_code_precedent="ISIN" code_precedent="FR0000120271" designation="TotalEnergies" code_devise_cotation="EUR" flag_mode_de_cotation="NON" />
+    <support_info_gen_consomme ID_support_info_generale="INFO002" ref_ID_fournisseur="FOURNPEA" origine_du_code_courant="ISIN" code_courant="FR0000131104" origine_du_code_precedent="ISIN" code_precedent="FR0000131104" designation="BNP Paribas A" code_devise_cotation="EUR" flag_mode_de_cotation="NON" />
+    <support_info_gen_consomme ID_support_info_generale="INFO003" ref_ID_fournisseur="FOURNPEA" origine_du_code_courant="ESPE" code_courant="999999999" origine_du_code_precedent="ESPE" code_precedent="999999999" designation="Cash EUR" code_devise_cotation="EUR" flag_mode_de_cotation="NON" />
+  </donnee_specifique>
+</penelop>
