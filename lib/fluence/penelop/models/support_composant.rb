@@ -59,7 +59,7 @@ module Fluence
 
         # Calculate the gain/loss percentage if PMV indicator is available
         def gain_loss_percentage
-          return nil unless indicateur_de_pmv && valeur_cotation_euro&.positive?
+          return nil if !indicateur_de_pmv || !valeur_cotation_euro&.positive?
 
           ((indicateur_de_pmv - valeur_cotation_euro) / valeur_cotation_euro * 100).round(2)
         end
