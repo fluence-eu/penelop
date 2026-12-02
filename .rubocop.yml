@@ -1,66 +1,22 @@
-AllCops:
-  TargetRubyVersion: 3.1
-  NewCops: enable
-  SuggestExtensions: false
-  Exclude:
-    - 'vendor/**/*'
-    - 'bin/**/*'
-    - 'tmp/**/*'
-    - 'coverage/**/*'
-    - 'pkg/**/*'
+# Omakase Ruby styling for Rails
+inherit_gem: { rubocop-rails-omakase: rubocop.yml }
 
-# Style
-Style/FrozenStringLiteralComment:
-  Enabled: true
+# Overwrite or add rules to create your own house style
+#
+# # Use `[a, [b, c]]` not `[ a, [ b, c ] ]`
+Layout/SpaceInsideArrayLiteralBrackets:
+  EnforcedStyle: no_space
 
 Style/StringLiterals:
   EnforcedStyle: single_quotes
+  Include:
+    - "**/*"
 
-Style/StringLiteralsInInterpolation:
-  EnforcedStyle: single_quotes
-
-Style/SafeNavigation:
+Bundler/DuplicatedGem:
   Enabled: true
 
-# Layout
-Layout/LineLength:
-  Max: 160
+Bundler/DuplicatedGroup:
+  Enabled: true
 
-# Metrics
-Metrics/MethodLength:
-  Max: 50
-
-Metrics/ClassLength:
-  Max: 500
-
-Metrics/ModuleLength:
-  Max: 500
-
-Metrics/BlockLength:
-  Exclude:
-    - 'spec/**/*'
-    - '*.gemspec'
-
-Metrics/AbcSize:
-  Max: 70
-
-Metrics/CyclomaticComplexity:
-  Max: 20
-
-Metrics/PerceivedComplexity:
-  Max: 20
-
-# Lint
-Lint/UnusedMethodArgument:
-  AllowUnusedKeywordArguments: true
-
-# Gemspec
-Gemspec/DevelopmentDependencies:
-  Enabled: false
-
-# Naming
-Naming/FileName:
-  Exclude:
-    - 'Gemfile'
-    - 'Rakefile'
-    - 'lib/fluence-penelop.rb'
+Bundler/OrderedGems:
+  Enabled: true
