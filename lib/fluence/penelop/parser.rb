@@ -64,7 +64,7 @@ module Fluence
 
         unless doc.root.name == 'penelop'
           raise InvalidFormatError,
-                "Expected 'penelop' root element, got '#{doc.root.name}'"
+            "Expected 'penelop' root element, got '#{doc.root.name}'"
         end
 
         parse_penelop(doc.root)
@@ -150,7 +150,7 @@ module Fluence
 
         # Parse support_composants
         contrat.support_composants = node.xpath('support_composants/support_composant')
-                                         .map { |n| parse_support_composant(n) }
+          .map { |n| parse_support_composant(n) }
 
         # Parse evt_globaux
         contrat.evt_globaux = node.xpath('evt_globaux/evt_global').map do |evt_node|
@@ -199,19 +199,19 @@ module Fluence
         end
 
         donnee_specifique.fournisseurs_consommes = node.xpath('fournisseur_consomme')
-                                                       .map { |n| parse_fournisseur(n) }
+          .map { |n| parse_fournisseur(n) }
 
         donnee_specifique.intermediaires_consommes = node.xpath('intermediaire_consomme')
-                                                         .map { |n| parse_intermediaire(n) }
+          .map { |n| parse_intermediaire(n) }
 
         donnee_specifique.supports_info_gen_consommes = node.xpath('support_info_gen_consomme')
-                                                            .map { |n| parse_support_info(n) }
+          .map { |n| parse_support_info(n) }
 
         donnee_specifique.codes_categorisation_support = node.xpath('code_categorisation_support')
-                                                             .map { |n| parse_code_categorisation(n) }
+          .map { |n| parse_code_categorisation(n) }
 
         donnee_specifique.codes_evenement_expediteur = node.xpath('code_evenement_expediteur')
-                                                           .map { |n| parse_code_evenement(n) }
+          .map { |n| parse_code_evenement(n) }
 
         donnee_specifique
       end

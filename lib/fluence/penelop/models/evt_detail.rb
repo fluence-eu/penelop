@@ -34,7 +34,7 @@ module Fluence
 
         # Relations
         belongs_to :support_info, foreign_key: :ref_id_interne_support_info_generale,
-                                  finder: :find_support_info
+          finder: :find_support_info
 
         # Check if this is a generated detail (e.g., cash counterpart in arbitrage)
         def generated?

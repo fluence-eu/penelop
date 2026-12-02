@@ -37,7 +37,7 @@ module Fluence
         # Relations
         belongs_to :fournisseur, foreign_key: :ref_id_fournisseur, finder: :find_fournisseur
         belongs_to :categorisation, foreign_key: :ref_id_categorisation_support,
-                                    finder: :find_categorisation_support
+          finder: :find_categorisation_support
 
         # Check if this is a cash/euro fund
         def cash?

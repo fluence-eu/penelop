@@ -45,7 +45,7 @@ module Fluence
 
         # Relations
         belongs_to :support_info, foreign_key: :ref_id_support_info_generale,
-                                  finder: :find_support_info
+          finder: :find_support_info
 
         # Check if quantity is expressed as amount (not units)
         def quantity_as_amount?
