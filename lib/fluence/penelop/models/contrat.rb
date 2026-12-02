@@ -146,14 +146,14 @@ module Fluence
 
         # Calculate total gain/loss
         def gain_loss
-          return nil unless valeur_acquise && somme_versements && somme_rachats
+          return nil if !valeur_acquise || !somme_versements || !somme_rachats
 
           valeur_acquise - somme_versements + somme_rachats
         end
 
         # Calculate performance percentage
         def performance_percentage
-          return nil unless valeur_acquise && somme_versements&.positive?
+          return nil if !valeur_acquise || !somme_versements&.positive?
 
           net_investment = somme_versements - (somme_rachats || 0)
           return nil if net_investment <= 0

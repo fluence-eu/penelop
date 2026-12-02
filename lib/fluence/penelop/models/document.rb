@@ -43,8 +43,11 @@ module Fluence
 
         # Delegations to donnee_specifique
         delegate :produits, to: :donnee_specifique, default: []
-        delegate :find_produit, :find_support_info, :find_fournisseur,
-                 :find_intermediaire, :find_categorisation_support,
+        delegate :find_produit,
+                 :find_support_info,
+                 :find_fournisseur,
+                 :find_intermediaire,
+                 :find_categorisation_support,
                  to: :donnee_specifique
 
         # Check if the document version is supported

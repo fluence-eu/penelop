@@ -44,8 +44,9 @@ module Fluence
         attribute :info_complementaire, type: :string
 
         # Relations
-        belongs_to :support_info, foreign_key: :ref_id_support_info_generale,
-                                  finder: :find_support_info
+        belongs_to :support_info,
+                   foreign_key: :ref_id_support_info_generale,
+                   finder: :find_support_info
 
         # Check if quantity is expressed as amount (not units)
         def quantity_as_amount?
@@ -59,7 +60,7 @@ module Fluence
 
         # Calculate the gain/loss percentage if PMV indicator is available
         def gain_loss_percentage
-          return nil unless indicateur_de_pmv && valeur_cotation_euro&.positive?
+          return nil if !indicateur_de_pmv || !valeur_cotation_euro&.positive?
 
           ((indicateur_de_pmv - valeur_cotation_euro) / valeur_cotation_euro * 100).round(2)
         end

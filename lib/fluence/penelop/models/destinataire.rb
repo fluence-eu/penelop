@@ -49,7 +49,7 @@ module Fluence
 
         # Get the date range of the file
         def date_range
-          return nil unless date_debut_historique && date_fin_historique
+          return nil if !date_debut_historique || !date_fin_historique
 
           date_debut_historique..date_fin_historique
         end

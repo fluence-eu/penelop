@@ -67,11 +67,11 @@ module Fluence
         # Returns the full name with civility
         def full_name
           civility_text = case code_civilite
-                          when 'MON' then 'M.'
-                          when 'MME' then 'Mme'
-                          when 'MLE' then 'Mlle'
-                          else ''
-                          end
+          when 'MON' then 'M.'
+          when 'MME' then 'Mme'
+          when 'MLE' then 'Mlle'
+          else ''
+          end
 
           [civility_text, display_name].reject(&:empty?).join(' ')
         end

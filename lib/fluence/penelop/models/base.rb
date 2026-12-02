@@ -360,7 +360,7 @@ module Fluence
         #   contrat.info_complementaire = "type=UC;count=5"
         #   contrat.parsed_info # => { type: "UC", count: 5 }
         def parsed_info
-          return {} unless respond_to?(:info_complementaire) && info_complementaire
+          return {} if !respond_to?(:info_complementaire) || !info_complementaire
 
           text = info_complementaire.to_s.strip
           return {} if text.empty?
